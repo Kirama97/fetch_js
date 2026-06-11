@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Connexion</title>
+</head>
+<body>
+    <div class="w-screen h-screen bg-neutral-400 flex items-center justify-center">
+
+        <div class="w-full max-w-xl p-5 bg-white">
+
+            <h1 class="text-center font-bold text-xl">Connexion</h1>
+
+            <form action="">
+                <div class="flex flex-col gap-2">
+                    <label for="email">Email</label>
+                    <input
+                        class="border py-1 px-3 border-black"
+                        type="email" name="email" id="email" placeholder="exemple@gmail.com">
+                </div>
+                <div class="flex flex-col gap-2 mt-2">
+                    <label for="password">Mot de passe</label>
+                    <input
+                        class="border py-1 px-3 border-black"
+                        type="password" name="password" id="password" placeholder="Mot de passe">
+                </div>
+
+                <button type="submit" id="btn1" class="w-full bg-black text-white mt-10 py-2 mb-2">Se connecter</button>
+                <a href="/inscription.html" class="text-red-600 font-bold underline">S'inscrire</a>
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
